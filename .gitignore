@@ -1,0 +1,35 @@
+# --- Python ---
+# Virtual Environment folder
+venv/
+
+# Byte-compiled / optimized / C extensions
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Project Specific ---
+# Output folder for generated images
+output/
+processed_images/
+
+# Data folder (if you don't want to track large image files)
+# For this project, you might want to track the data, so keep this commented out
+# data/
+
+# --- IDE / Editor ---
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# --- Operating System ---
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
